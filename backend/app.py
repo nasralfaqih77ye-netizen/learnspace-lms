@@ -1,4 +1,4 @@
-﻿
+
 from functools import wraps
 from datetime import datetime, timezone
 import json
@@ -179,9 +179,9 @@ def register():
             with conn.cursor() as cur:
                 cur.execute(
                     """
-                    INSERT INTO users (name, email, password_hash)
-                    VALUES (%s, %s, %s)
-                    RETURNING id, name, email
+                    INSERT INTO users (name, email, password_hash, role)
+                    VALUES (%s, %s, %s, 'student')
+                    RETURNING id, name, email, role
                     """,
                     (name, email, password_hash),
                 )

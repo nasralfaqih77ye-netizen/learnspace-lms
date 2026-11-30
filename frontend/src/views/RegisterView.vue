@@ -155,9 +155,6 @@ a {
   color: #2563eb;
 }
 
-<style scoped>
-/* Your existing CSS remains here */
-
 input::placeholder {
   color: #94a3b8;
   opacity: 1;

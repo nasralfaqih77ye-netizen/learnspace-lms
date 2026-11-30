@@ -16,7 +16,7 @@ import StudentDashboardView from '../views/StudentDashboardView.vue'
 import InstructorDashboardView from '../views/InstructorDashboardView.vue'
 import SuperAdminDashboardView from '../views/SuperAdminDashboardView.vue'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5001'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
