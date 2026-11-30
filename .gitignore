@@ -1,0 +1,35 @@
+﻿# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend
+node_modules/
+dist/
+
+# Local databases, logs, uploads, and generated data
+*.db
+*.sqlite
+*.sqlite3
+*.log
+backend/private_uploads/
+uploads/
+
+# Local backups and temporary patch artifacts
+_backup*/
+*.bak
+*.patch.txt
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Temporary implementation artifacts
+backend/phase*.txt
+
